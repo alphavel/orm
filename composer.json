@@ -1,12 +1,13 @@
 {
     "name": "alphavel/orm",
-    "description": "Eloquent-like relationships for Alphavel Model",
+    "description": "[DEPRECATED] Use alphavel/database v2.0+ - Eloquent-like relationships for Alphavel Model",
     "type": "library",
     "license": "MIT",
+    "abandoned": "alphavel/database",
     "require": {
         "php": "^8.1",
         "alphavel/alphavel": "^1.0",
-        "alphavel/database": "^1.0"
+        "alphavel/database": "^2.0"
     },
     "autoload": {
         "psr-4": {

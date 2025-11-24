@@ -1,5 +1,44 @@
 # Alphavel ORM - Eloquent-like Relationships
 
+## ⚠️ DEPRECATED - Package Merged into alphavel/database v2.0+
+
+**This package has been unified into `alphavel/database` v2.0.0**
+
+### 🔄 Migration Instructions
+
+```bash
+# Remove this package
+composer remove alphavel/orm
+
+# Update database to v2.0 (includes ORM)
+composer require alphavel/database:^2.0
+```
+
+### ✅ Backward Compatibility
+
+**Your code continues to work without changes!**
+
+Old namespace is aliased automatically:
+```php
+// v1.x (separate package)
+use Alphavel\ORM\HasRelationships;  // Still works! ✅
+
+// v2.0+ (unified package)
+use Alphavel\Database\ORM\HasRelationships;  // New namespace
+```
+
+### 📚 Documentation
+
+See: [alphavel/database README](https://github.com/alphavel/database)
+
+---
+
+## Legacy Documentation
+
+**Note:** This documentation is for historical reference. Please use alphavel/database v2.0+ documentation.
+
+---
+
 **TIER 2: Production Ready** ✅
 
 High-performance ORM relationships with N+1 prevention, lazy loading, and eager loading support.
