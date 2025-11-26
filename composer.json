@@ -5,7 +5,7 @@
     "license": "MIT",
     "abandoned": "alphavel/database",
     "require": {
-        "php": "^8.1",
+        "php": "^8.4",
         "alphavel/alphavel": "^1.0",
         "alphavel/database": "^2.0"
     },
